@@ -1,9 +1,12 @@
+---
+tags:
+  - Character
+  - Pokemon
+---
 ![[Lux.png|200]]
-*clearly, you don't own an air fryer*
 
 **Species:** Shinx ♂️
 **Type:** Electric
-**Age:** 14 (as Shinx)
 **Ability:** Guts
 **Nature:** Naive
 

@@ -7,9 +7,11 @@ tags:
 
 **Species:** Eevee ♂️
 **Type:** Normal
-**Age:** 15 (as Eevee)
 **Ability:** Anticipation
 **Nature:** Lonely
+
+---
+
 ### Personality:
 Saint is an aloof and emotionally distant Eevee, though he reads as indifferent rather than actively rude. He rarely engages with hostility or small talk; when confronted, he tends to go quiet and act unilaterally rather than argue. He is highly independent and over-functions by habit, preferring to handle problems himself rather than involve others, even when cooperation would be more efficient. His initiative is frequently mistaken for arrogance, though he does not view himself as superior.
 
@@ -17,14 +19,6 @@ Despite this exterior, Saint is observant and perceptive, with an exceptional ab
 
 In truth, Saint cares deeply for those around him, but he keeps his emotions carefully hidden behind a composed exterior. In lighter moments, he displays a big appetite, which contrasts humorously with his otherwise reserved demeanor.
 
+---
+
 ### Backstory:
-TBD
-### Game Data (Not story relevant) :
-
-| **Moveset**  |
-| ------------ |
-| Swift        |
-| Weather Ball |
-| Protect      |
-| Helping Hand |
-

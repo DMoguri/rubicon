@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: dmoguri.github.io/rubicon
+  baseUrl: shinx.gay/rubicon
   ignorePatterns:
     - private
     - templates
